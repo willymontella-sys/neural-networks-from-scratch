@@ -1,0 +1,69 @@
+# Neural Networks from Scratch
+
+## Overview
+
+A progressive implementation of fundamental neural network and machine learning algorithms using Python and NumPy, without relying on deep learning frameworks or automatic differentiation.
+
+The project focuses on mathematical foundations, numerical correctness, computational efficiency, and systematic verification.
+
+## Implemented Features
+
+- Vector and matrix operations
+- NumPy broadcasting
+- ReLU activation
+- Artificial neurons and fully connected layers
+- Multi-layer forward propagation
+- Vectorized batch processing
+- Mean Squared Error (MSE)
+- Single-parameter gradient descent
+- Iterative training loops
+- Multi-parameter gradient descent
+- Numerical gradient checking using centered finite differences
+
+## Technical Approach
+
+- Explicit mathematical derivations
+- Vectorized NumPy implementations
+- Assertion-based numerical verification
+- Floating-point tolerance management
+- Incremental development and testing
+
+## Development Environment
+
+- Python 3.14
+- NumPy 2.5.4
+- Linux
+- Visual Studio Code Remote SSH
+
+## Installation
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Running the Examples
+
+```bash
+python projects/01_numpy/07_forward.py
+python projects/01_numpy/12_multi_parameter_gradient_descent.py
+python projects/01_numpy/13_gradient_checking.py
+```
+
+## Roadmap
+
+- [x] NumPy and linear algebra foundations
+- [x] Multi-layer forward propagation
+- [x] Batch processing
+- [x] Loss functions
+- [x] Gradient descent
+- [x] Numerical gradient checking
+- [ ] Backpropagation
+- [ ] End-to-end neural network training
+- [ ] Validation on real-world datasets
+- [ ] Computational performance analysis
+
+## Project Status
+
+Active development.
