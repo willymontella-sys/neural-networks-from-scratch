@@ -19,6 +19,9 @@ The project focuses on mathematical foundations, numerical correctness, computat
 - Iterative training loops
 - Multi-parameter gradient descent
 - Numerical gradient checking using centered finite differences
+- Single-layer backpropagation
+- Analytical weight and bias gradients
+- Numerical verification of all layer parameter gradients
 
 ## Technical Approach
 
@@ -49,6 +52,7 @@ pip install -r requirements.txt
 python projects/01_numpy/07_forward.py
 python projects/01_numpy/12_multi_parameter_gradient_descent.py
 python projects/01_numpy/13_gradient_checking.py
+python projects/01_numpy/14_backpropagation.py
 ```
 
 ## Roadmap
@@ -59,7 +63,8 @@ python projects/01_numpy/13_gradient_checking.py
 - [x] Loss functions
 - [x] Gradient descent
 - [x] Numerical gradient checking
-- [ ] Backpropagation
+- [x] Single-layer backpropagation
+- [ ] Multi-layer backpropagation
 - [ ] End-to-end neural network training
 - [ ] Validation on real-world datasets
 - [ ] Computational performance analysis
