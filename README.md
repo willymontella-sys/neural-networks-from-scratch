@@ -21,7 +21,8 @@ The project focuses on mathematical foundations, numerical correctness, computat
 - Numerical gradient checking using centered finite differences
 - Single-layer backpropagation
 - Analytical weight and bias gradients
-- Numerical verification of all layer parameter gradients
+- Analytical input gradients and backward gradient propagation
+- Numerical verification of weight, bias and input gradients
 
 ## Technical Approach
 
